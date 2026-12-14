@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Facturacion.Adapters.Zeus/Facturacion.Adapters.Zeus.csproj" />
+  <Project Path="Facturacion.Cli/Facturacion.Cli.csproj" />
+  <Project Path="Facturacion.Dian/Facturacion.Dian.csproj" />
+  <Project Path="Facturacion.Domain/Facturacion.Domain.csproj" />
+</Solution>
